@@ -1,0 +1,1 @@
+"""MathLab backend (FastAPI + SQLite)."""

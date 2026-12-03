@@ -1,0 +1,741 @@
+{
+  "topics": [
+    {
+      "id": "arithmetic",
+      "title": "Арифметика",
+      "status": "available"
+    },
+    {
+      "id": "fractions",
+      "title": "Бөлшектер",
+      "status": "available"
+    },
+    {
+      "id": "equations",
+      "title": "Теңдеулер",
+      "status": "available"
+    },
+    {
+      "id": "geometry",
+      "title": "Геометрия",
+      "status": "available"
+    },
+    {
+      "id": "functions",
+      "title": "Функциялар",
+      "status": "available"
+    }
+  ],
+  "tests": [
+    {
+      "id": "mixed",
+      "title": "Аралас тест",
+      "topicIds": [
+        "arithmetic",
+        "fractions",
+        "equations",
+        "geometry",
+        "functions"
+      ],
+      "questionsPerAttempt": 10,
+      "status": "available"
+    },
+    {
+      "id": "arithmetic",
+      "title": "Арифметика",
+      "topicIds": [
+        "arithmetic"
+      ],
+      "questionsPerAttempt": 10,
+      "status": "available"
+    },
+    {
+      "id": "fractions",
+      "title": "Бөлшектер",
+      "topicIds": [
+        "fractions"
+      ],
+      "questionsPerAttempt": 10,
+      "status": "available"
+    },
+    {
+      "id": "equations",
+      "title": "Теңдеулер",
+      "topicIds": [
+        "equations"
+      ],
+      "questionsPerAttempt": 10,
+      "status": "available"
+    },
+    {
+      "id": "geometry",
+      "title": "Геометрия",
+      "topicIds": [
+        "geometry"
+      ],
+      "questionsPerAttempt": 10,
+      "status": "available"
+    },
+    {
+      "id": "functions",
+      "title": "Функциялар",
+      "topicIds": [
+        "functions"
+      ],
+      "questionsPerAttempt": 10,
+      "status": "available"
+    }
+  ],
+  "questions": [
+    {
+      "id": "ar-1",
+      "topicId": "arithmetic",
+      "prompt": "Есептеңіз: $25 + 17 \\times 2$",
+      "options": [
+        "$84$",
+        "$59$",
+        "$69$",
+        "$52$"
+      ],
+      "correctIndex": 1,
+      "explanation": "Алдымен көбейту орындалады: $17 \\times 2 = 34$. Содан кейін қосамыз: $25 + 34 = 59$."
+    },
+    {
+      "id": "ar-2",
+      "topicId": "arithmetic",
+      "prompt": "$144 \\div 12$ неге тең?",
+      "options": [
+        "$11$",
+        "$12$",
+        "$13$",
+        "$14$"
+      ],
+      "correctIndex": 1,
+      "explanation": "$12 \\times 12 = 144$, сондықтан $144 \\div 12 = 12$."
+    },
+    {
+      "id": "ar-3",
+      "topicId": "arithmetic",
+      "prompt": "Есептеңіз: $(8 - 3)^2$",
+      "options": [
+        "$55$",
+        "$61$",
+        "$25$",
+        "$16$"
+      ],
+      "correctIndex": 2,
+      "explanation": "Алдымен жақша ішіндегі амал: $8 - 3 = 5$. Одан кейін дәрежеге шығарамыз: $5^2 = 25$."
+    },
+    {
+      "id": "ar-4",
+      "topicId": "arithmetic",
+      "prompt": "$360$ санының $25\\%$-і неге тең?",
+      "options": [
+        "$80$",
+        "$72$",
+        "$100$",
+        "$90$"
+      ],
+      "correctIndex": 3,
+      "explanation": "$25\\% = \\frac{1}{4}$, сондықтан $360 \\div 4 = 90$."
+    },
+    {
+      "id": "ar-5",
+      "topicId": "arithmetic",
+      "prompt": "Есептеңіз: $-7 + 12 - 9$",
+      "options": [
+        "$-4$",
+        "$4$",
+        "$-14$",
+        "$2$"
+      ],
+      "correctIndex": 0,
+      "explanation": "Солдан оңға қарай: $-7 + 12 = 5$, содан кейін $5 - 9 = -4$."
+    },
+    {
+      "id": "fr-1",
+      "topicId": "fractions",
+      "prompt": "$\\dfrac{1}{2} + \\dfrac{1}{4}$ неге тең?",
+      "options": [
+        "$\\frac{2}{6}$",
+        "$\\frac{3}{4}$",
+        "$\\frac{1}{6}$",
+        "$\\frac{2}{4}$"
+      ],
+      "correctIndex": 1,
+      "explanation": "Ортақ бөлім — $4$: $\\frac{1}{2} = \\frac{2}{4}$, сондықтан $\\frac{2}{4} + \\frac{1}{4} = \\frac{3}{4}$."
+    },
+    {
+      "id": "fr-2",
+      "topicId": "fractions",
+      "prompt": "Көбейтіндіні табыңыз: $\\dfrac{2}{3} \\cdot \\dfrac{3}{5}$",
+      "options": [
+        "$\\frac{5}{8}$",
+        "$\\frac{1}{3}$",
+        "$\\frac{2}{5}$",
+        "$\\frac{6}{8}$"
+      ],
+      "correctIndex": 2,
+      "explanation": "Алымды алымға, бөлімді бөлімге көбейтеміз: $\\frac{2 \\cdot 3}{3 \\cdot 5} = \\frac{6}{15} = \\frac{2}{5}$."
+    },
+    {
+      "id": "fr-3",
+      "topicId": "fractions",
+      "prompt": "$\\dfrac{18}{24}$ бөлшегін қысқартыңыз.",
+      "options": [
+        "$\\frac{3}{4}$",
+        "$\\frac{2}{3}$",
+        "$\\frac{4}{5}$",
+        "$\\frac{9}{14}$"
+      ],
+      "correctIndex": 0,
+      "explanation": "$18$ мен $24$-тің ең үлкен ортақ бөлгіші — $6$: $\\frac{18 \\div 6}{24 \\div 6} = \\frac{3}{4}$."
+    },
+    {
+      "id": "fr-4",
+      "topicId": "fractions",
+      "prompt": "Қай бөлшек ең үлкен?",
+      "options": [
+        "$\\frac{3}{5}$",
+        "$\\frac{5}{8}$",
+        "$\\frac{7}{12}$",
+        "$\\frac{2}{3}$"
+      ],
+      "correctIndex": 3,
+      "explanation": "Ортақ бөлімге ($120$) келтіреміз: $\\frac{72}{120},\\ \\frac{75}{120},\\ \\frac{70}{120},\\ \\frac{80}{120}$. Ең үлкені — $\\frac{2}{3}$."
+    },
+    {
+      "id": "fr-5",
+      "topicId": "fractions",
+      "prompt": "$1\\dfrac{1}{2} - \\dfrac{3}{4}$ неге тең?",
+      "options": [
+        "$\\frac{1}{4}$",
+        "$\\frac{3}{4}$",
+        "$1\\frac{1}{4}$",
+        "$\\frac{1}{2}$"
+      ],
+      "correctIndex": 1,
+      "explanation": "$1\\frac{1}{2} = \\frac{6}{4}$, сондықтан $\\frac{6}{4} - \\frac{3}{4} = \\frac{3}{4}$."
+    },
+    {
+      "id": "eq-1",
+      "topicId": "equations",
+      "prompt": "$2x + 6 = 16$. $x$ неге тең?",
+      "options": [
+        "$4$",
+        "$5$",
+        "$6$",
+        "$8$"
+      ],
+      "correctIndex": 1,
+      "explanation": "$6$-ны оң жаққа шығарамыз: $2x = 16 - 6 = 10$. Екі жағын $2$-ге бөлеміз: $x = 5$."
+    },
+    {
+      "id": "eq-2",
+      "topicId": "equations",
+      "prompt": "Теңдеуді шешіңіз: $3x - 7 = 11$",
+      "options": [
+        "$3$",
+        "$4$",
+        "$6$",
+        "$18$"
+      ],
+      "correctIndex": 2,
+      "explanation": "$3x = 11 + 7 = 18$, демек $x = 18 \\div 3 = 6$."
+    },
+    {
+      "id": "eq-3",
+      "topicId": "equations",
+      "prompt": "$\\dfrac{x}{4} = 9$. $x$ неге тең?",
+      "options": [
+        "$36$",
+        "$13$",
+        "$5$",
+        "$2{,}25$"
+      ],
+      "correctIndex": 0,
+      "explanation": "Теңдеудің екі жағын да $4$-ке көбейтеміз: $x = 9 \\cdot 4 = 36$."
+    },
+    {
+      "id": "eq-4",
+      "topicId": "equations",
+      "prompt": "$5(x - 2) = 15$ теңдеуінің түбірін табыңыз.",
+      "options": [
+        "$1$",
+        "$3$",
+        "$\\frac{17}{5}$",
+        "$5$"
+      ],
+      "correctIndex": 3,
+      "explanation": "Екі жағын $5$-ке бөлеміз: $x - 2 = 3$, демек $x = 5$."
+    },
+    {
+      "id": "eq-5",
+      "topicId": "equations",
+      "prompt": "$x^2 = 49$ теңдеуінің оң түбірі қандай?",
+      "options": [
+        "$7$",
+        "$9$",
+        "$24{,}5$",
+        "$49$"
+      ],
+      "correctIndex": 0,
+      "explanation": "$7^2 = 49$, сондықтан оң түбір $x = 7$. (Теріс түбірі — $x = -7$.)"
+    },
+    {
+      "id": "ar-6",
+      "topicId": "arithmetic",
+      "prompt": "Есептеңіз: $48 \\div 6 + 3 \\cdot 4$",
+      "options": [
+        "$44$",
+        "$20$",
+        "$36$",
+        "$18$"
+      ],
+      "correctIndex": 1,
+      "explanation": "Алдымен бөлу мен көбейту: $48 \\div 6 = 8$, $3 \\cdot 4 = 12$. Содан кейін қосамыз: $8 + 12 = 20$."
+    },
+    {
+      "id": "ar-7",
+      "topicId": "arithmetic",
+      "prompt": "$2^5$ неге тең?",
+      "options": [
+        "$10$",
+        "$25$",
+        "$32$",
+        "$64$"
+      ],
+      "correctIndex": 2,
+      "explanation": "$2^5 = 2 \\cdot 2 \\cdot 2 \\cdot 2 \\cdot 2 = 32$."
+    },
+    {
+      "id": "ar-8",
+      "topicId": "arithmetic",
+      "prompt": "$1500$ санын $20\\%$-ке арттырсақ, қандай сан шығады?",
+      "options": [
+        "$1520$",
+        "$1700$",
+        "$1800$",
+        "$1300$"
+      ],
+      "correctIndex": 2,
+      "explanation": "$1500$-дің $20\\%$-і: $1500 \\cdot 0{,}2 = 300$. Демек $1500 + 300 = 1800$."
+    },
+    {
+      "id": "ar-9",
+      "topicId": "arithmetic",
+      "prompt": "Есептеңіз: $(-6) \\cdot (-4) - 10$",
+      "options": [
+        "$14$",
+        "$-34$",
+        "$34$",
+        "$-14$"
+      ],
+      "correctIndex": 0,
+      "explanation": "Екі теріс санның көбейтіндісі оң: $(-6) \\cdot (-4) = 24$. Содан кейін $24 - 10 = 14$."
+    },
+    {
+      "id": "ar-10",
+      "topicId": "arithmetic",
+      "prompt": "$12$ және $18$ сандарының ең кіші ортақ еселігін табыңыз.",
+      "options": [
+        "$6$",
+        "$36$",
+        "$72$",
+        "$216$"
+      ],
+      "correctIndex": 1,
+      "explanation": "$12 = 2^2 \\cdot 3$, $18 = 2 \\cdot 3^2$. ЕКОЕ $= 2^2 \\cdot 3^2 = 36$."
+    },
+    {
+      "id": "fr-6",
+      "topicId": "fractions",
+      "prompt": "$\\dfrac{5}{6} - \\dfrac{1}{3}$ неге тең?",
+      "options": [
+        "$\\frac{1}{2}$",
+        "$\\frac{4}{3}$",
+        "$\\frac{2}{3}$",
+        "$\\frac{1}{3}$"
+      ],
+      "correctIndex": 0,
+      "explanation": "$\\frac{1}{3} = \\frac{2}{6}$, сондықтан $\\frac{5}{6} - \\frac{2}{6} = \\frac{3}{6} = \\frac{1}{2}$."
+    },
+    {
+      "id": "fr-7",
+      "topicId": "fractions",
+      "prompt": "Бөліндіні табыңыз: $\\dfrac{3}{4} \\div \\dfrac{3}{8}$",
+      "options": [
+        "$\\frac{9}{32}$",
+        "$2$",
+        "$\\frac{1}{2}$",
+        "$\\frac{6}{12}$"
+      ],
+      "correctIndex": 1,
+      "explanation": "Бөлшекке бөлу — кері бөлшекке көбейту: $\\frac{3}{4} \\cdot \\frac{8}{3} = \\frac{24}{12} = 2$."
+    },
+    {
+      "id": "fr-8",
+      "topicId": "fractions",
+      "prompt": "$0{,}75$ ондық бөлшегін жай бөлшек түрінде жазыңыз.",
+      "options": [
+        "$\\frac{7}{10}$",
+        "$\\frac{3}{5}$",
+        "$\\frac{7}{5}$",
+        "$\\frac{3}{4}$"
+      ],
+      "correctIndex": 3,
+      "explanation": "$0{,}75 = \\frac{75}{100}$. $25$-ке қысқартамыз: $\\frac{3}{4}$."
+    },
+    {
+      "id": "fr-9",
+      "topicId": "fractions",
+      "prompt": "$60$ санының $\\dfrac{2}{5}$ бөлігі неге тең?",
+      "options": [
+        "$30$",
+        "$12$",
+        "$24$",
+        "$150$"
+      ],
+      "correctIndex": 2,
+      "explanation": "$60 \\div 5 = 12$ — бір бөлігі. Екі бөлігі: $12 \\cdot 2 = 24$."
+    },
+    {
+      "id": "fr-10",
+      "topicId": "fractions",
+      "prompt": "Есептеңіз: $2\\dfrac{1}{3} \\cdot \\dfrac{3}{7}$",
+      "options": [
+        "$1$",
+        "$\\frac{2}{7}$",
+        "$\\frac{6}{7}$",
+        "$2$"
+      ],
+      "correctIndex": 0,
+      "explanation": "$2\\frac{1}{3} = \\frac{7}{3}$, сондықтан $\\frac{7}{3} \\cdot \\frac{3}{7} = \\frac{21}{21} = 1$."
+    },
+    {
+      "id": "eq-6",
+      "topicId": "equations",
+      "prompt": "Теңдеуді шешіңіз: $4x + 3 = 2x + 11$",
+      "options": [
+        "$7$",
+        "$4$",
+        "$2$",
+        "$8$"
+      ],
+      "correctIndex": 1,
+      "explanation": "$x$-тері бір жаққа, сандарды екінші жаққа жинаймыз: $4x - 2x = 11 - 3$, $2x = 8$, $x = 4$."
+    },
+    {
+      "id": "eq-7",
+      "topicId": "equations",
+      "prompt": "$7 - x = 2$. $x$ неге тең?",
+      "options": [
+        "$-5$",
+        "$9$",
+        "$5$",
+        "$-9$"
+      ],
+      "correctIndex": 2,
+      "explanation": "$x = 7 - 2 = 5$. Тексеру: $7 - 5 = 2$."
+    },
+    {
+      "id": "eq-8",
+      "topicId": "equations",
+      "prompt": "$\\dfrac{x + 1}{3} = 4$ теңдеуінің түбірін табыңыз.",
+      "options": [
+        "$11$",
+        "$13$",
+        "$7$",
+        "$12$"
+      ],
+      "correctIndex": 0,
+      "explanation": "Екі жағын $3$-ке көбейтеміз: $x + 1 = 12$, демек $x = 11$."
+    },
+    {
+      "id": "eq-9",
+      "topicId": "equations",
+      "prompt": "Теңдеуді шешіңіз: $2(x + 3) = 3(x - 1)$",
+      "options": [
+        "$3$",
+        "$-9$",
+        "$1$",
+        "$9$"
+      ],
+      "correctIndex": 3,
+      "explanation": "Жақшаларды ашамыз: $2x + 6 = 3x - 3$. Демек $6 + 3 = 3x - 2x$, $x = 9$."
+    },
+    {
+      "id": "eq-10",
+      "topicId": "equations",
+      "prompt": "Сан мен оның екі еселенген мәнінің қосындысы $45$-ке тең. Бұл қандай сан?",
+      "options": [
+        "$30$",
+        "$15$",
+        "$9$",
+        "$22{,}5$"
+      ],
+      "correctIndex": 1,
+      "explanation": "Санды $x$ деп белгілейміз: $x + 2x = 45$, $3x = 45$, $x = 15$."
+    },
+    {
+      "id": "ge-1",
+      "topicId": "geometry",
+      "prompt": "Қабырғалары $8$ см және $5$ см тіктөртбұрыштың периметрі қандай?",
+      "options": [
+        "$13$ см",
+        "$40$ см",
+        "$26$ см",
+        "$21$ см"
+      ],
+      "correctIndex": 2,
+      "explanation": "$P = 2(a + b) = 2(8 + 5) = 26$ см."
+    },
+    {
+      "id": "ge-2",
+      "topicId": "geometry",
+      "prompt": "Қабырғалары $7$ см және $4$ см тіктөртбұрыштың ауданы қандай?",
+      "options": [
+        "$22\\text{ см}^2$",
+        "$28\\text{ см}^2$",
+        "$11\\text{ см}^2$",
+        "$56\\text{ см}^2$"
+      ],
+      "correctIndex": 1,
+      "explanation": "$S = a \\cdot b = 7 \\cdot 4 = 28\\text{ см}^2$."
+    },
+    {
+      "id": "ge-3",
+      "topicId": "geometry",
+      "prompt": "Үшбұрыштың екі бұрышы $50^\\circ$ және $60^\\circ$. Үшінші бұрышы неге тең?",
+      "options": [
+        "$70^\\circ$",
+        "$90^\\circ$",
+        "$110^\\circ$",
+        "$80^\\circ$"
+      ],
+      "correctIndex": 0,
+      "explanation": "Үшбұрыш бұрыштарының қосындысы $180^\\circ$: $180^\\circ - 50^\\circ - 60^\\circ = 70^\\circ$."
+    },
+    {
+      "id": "ge-4",
+      "topicId": "geometry",
+      "prompt": "Ауданы $49\\text{ см}^2$ шаршының периметрі қандай?",
+      "options": [
+        "$7$ см",
+        "$14$ см",
+        "$28$ см",
+        "$49$ см"
+      ],
+      "correctIndex": 2,
+      "explanation": "Шаршының қабырғасы: $\\sqrt{49} = 7$ см. Периметрі: $4 \\cdot 7 = 28$ см."
+    },
+    {
+      "id": "ge-5",
+      "topicId": "geometry",
+      "prompt": "Тікбұрышты үшбұрыштың катеттері $3$ және $4$. Гипотенузасы неге тең?",
+      "options": [
+        "$7$",
+        "$5$",
+        "$6$",
+        "$12$"
+      ],
+      "correctIndex": 1,
+      "explanation": "Пифагор теоремасы: $c = \\sqrt{3^2 + 4^2} = \\sqrt{25} = 5$."
+    },
+    {
+      "id": "ge-6",
+      "topicId": "geometry",
+      "prompt": "Табаны $10$ см, биіктігі $6$ см үшбұрыштың ауданы қандай?",
+      "options": [
+        "$60\\text{ см}^2$",
+        "$16\\text{ см}^2$",
+        "$30\\text{ см}^2$",
+        "$32\\text{ см}^2$"
+      ],
+      "correctIndex": 2,
+      "explanation": "$S = \\frac{1}{2} a h = \\frac{1}{2} \\cdot 10 \\cdot 6 = 30\\text{ см}^2$."
+    },
+    {
+      "id": "ge-7",
+      "topicId": "geometry",
+      "prompt": "Радиусы $5$ см шеңбердің ұзындығы қандай?",
+      "options": [
+        "$5\\pi$ см",
+        "$25\\pi$ см",
+        "$20\\pi$ см",
+        "$10\\pi$ см"
+      ],
+      "correctIndex": 3,
+      "explanation": "$C = 2\\pi r = 2\\pi \\cdot 5 = 10\\pi$ см."
+    },
+    {
+      "id": "ge-8",
+      "topicId": "geometry",
+      "prompt": "Радиусы $3$ см дөңгелектің ауданы қандай?",
+      "options": [
+        "$9\\pi\\text{ см}^2$",
+        "$6\\pi\\text{ см}^2$",
+        "$3\\pi\\text{ см}^2$",
+        "$18\\pi\\text{ см}^2$"
+      ],
+      "correctIndex": 0,
+      "explanation": "$S = \\pi r^2 = \\pi \\cdot 3^2 = 9\\pi\\text{ см}^2$."
+    },
+    {
+      "id": "ge-9",
+      "topicId": "geometry",
+      "prompt": "Төртбұрыштың ішкі бұрыштарының қосындысы неге тең?",
+      "options": [
+        "$180^\\circ$",
+        "$360^\\circ$",
+        "$540^\\circ$",
+        "$270^\\circ$"
+      ],
+      "correctIndex": 1,
+      "explanation": "Төртбұрышты диагональ екі үшбұрышқа бөледі: $2 \\cdot 180^\\circ = 360^\\circ$."
+    },
+    {
+      "id": "ge-10",
+      "topicId": "geometry",
+      "prompt": "Сыбайлас бұрыштардың бірі $35^\\circ$. Екіншісі неге тең?",
+      "options": [
+        "$55^\\circ$",
+        "$135^\\circ$",
+        "$325^\\circ$",
+        "$145^\\circ$"
+      ],
+      "correctIndex": 3,
+      "explanation": "Сыбайлас бұрыштардың қосындысы $180^\\circ$: $180^\\circ - 35^\\circ = 145^\\circ$."
+    },
+    {
+      "id": "fn-1",
+      "topicId": "functions",
+      "prompt": "$f(x) = 2x + 3$ болса, $f(4)$ неге тең?",
+      "options": [
+        "$9$",
+        "$11$",
+        "$14$",
+        "$24$"
+      ],
+      "correctIndex": 1,
+      "explanation": "$x$-тің орнына $4$-ті қоямыз: $f(4) = 2 \\cdot 4 + 3 = 11$."
+    },
+    {
+      "id": "fn-2",
+      "topicId": "functions",
+      "prompt": "$y = -3x + 5$ функциясының бұрыштық коэффициенті қандай?",
+      "options": [
+        "$5$",
+        "$3$",
+        "$-3$",
+        "$-\\frac{5}{3}$"
+      ],
+      "correctIndex": 2,
+      "explanation": "$y = kx + b$ түріндегі функцияда бұрыштық коэффициент — $k$. Мұнда $k = -3$."
+    },
+    {
+      "id": "fn-3",
+      "topicId": "functions",
+      "prompt": "$y = 2x - 4$ графигі $Ox$ осін қай нүктеде қияды?",
+      "options": [
+        "$(2;\\ 0)$",
+        "$(0;\\ -4)$",
+        "$(-2;\\ 0)$",
+        "$(4;\\ 0)$"
+      ],
+      "correctIndex": 0,
+      "explanation": "$Ox$ осінде $y = 0$: $2x - 4 = 0$, $x = 2$. Нүкте — $(2;\\ 0)$."
+    },
+    {
+      "id": "fn-4",
+      "topicId": "functions",
+      "prompt": "$y = 3x - 7$ графигі $Oy$ осін қай нүктеде қияды?",
+      "options": [
+        "$(0;\\ 7)$",
+        "$(-7;\\ 0)$",
+        "$(\\frac{7}{3};\\ 0)$",
+        "$(0;\\ -7)$"
+      ],
+      "correctIndex": 3,
+      "explanation": "$Oy$ осінде $x = 0$: $y = 3 \\cdot 0 - 7 = -7$. Нүкте — $(0;\\ -7)$."
+    },
+    {
+      "id": "fn-5",
+      "topicId": "functions",
+      "prompt": "Қай нүкте $y = x^2$ функциясының графигінде жатады?",
+      "options": [
+        "$(3;\\ 6)$",
+        "$(-3;\\ 9)$",
+        "$(2;\\ 2)$",
+        "$(-2;\\ -4)$"
+      ],
+      "correctIndex": 1,
+      "explanation": "$(-3)^2 = 9$, сондықтан $(-3;\\ 9)$ графикте жатады. Қалғандарында $y \\ne x^2$."
+    },
+    {
+      "id": "fn-6",
+      "topicId": "functions",
+      "prompt": "$y = \\dfrac{1}{x - 2}$ функциясының анықталу облысы қандай?",
+      "options": [
+        "$x \\ne 0$",
+        "$x > 2$",
+        "$x \\ne 2$",
+        "$x \\ne -2$"
+      ],
+      "correctIndex": 2,
+      "explanation": "Бөлім нөлге тең болмауы керек: $x - 2 \\ne 0$, яғни $x \\ne 2$."
+    },
+    {
+      "id": "fn-7",
+      "topicId": "functions",
+      "prompt": "Қай функция өспелі?",
+      "options": [
+        "$y = 4x - 1$",
+        "$y = -2x + 3$",
+        "$y = 5$",
+        "$y = -x$"
+      ],
+      "correctIndex": 0,
+      "explanation": "Сызықтық функция $k > 0$ болғанда өседі. Тек $y = 4x - 1$ үшін $k = 4 > 0$."
+    },
+    {
+      "id": "fn-8",
+      "topicId": "functions",
+      "prompt": "Қай түзу $y = 3x + 1$ түзуіне параллель?",
+      "options": [
+        "$y = -3x + 1$",
+        "$y = \\frac{1}{3}x + 1$",
+        "$y = 3x - 4$",
+        "$y = x + 3$"
+      ],
+      "correctIndex": 2,
+      "explanation": "Параллель түзулердің бұрыштық коэффициенттері тең: $k = 3$. Бұл — $y = 3x - 4$."
+    },
+    {
+      "id": "fn-9",
+      "topicId": "functions",
+      "prompt": "$y = (x - 1)^2 + 2$ параболасының төбесі қай нүктеде?",
+      "options": [
+        "$(-1;\\ 2)$",
+        "$(1;\\ 2)$",
+        "$(1;\\ -2)$",
+        "$(2;\\ 1)$"
+      ],
+      "correctIndex": 1,
+      "explanation": "$y = (x - m)^2 + n$ параболасының төбесі — $(m;\\ n)$. Мұнда $(1;\\ 2)$."
+    },
+    {
+      "id": "fn-10",
+      "topicId": "functions",
+      "prompt": "$(0;\\ 1)$ және $(2;\\ 5)$ нүктелері арқылы өтетін түзудің теңдеуі қандай?",
+      "options": [
+        "$y = x + 3$",
+        "$y = 3x + 1$",
+        "$y = 2x + 5$",
+        "$y = 2x + 1$"
+      ],
+      "correctIndex": 3,
+      "explanation": "$b = 1$ (себебі $x = 0$-де $y = 1$). $k = \\frac{5 - 1}{2 - 0} = 2$. Демек $y = 2x + 1$."
+    }
+  ]
+}
